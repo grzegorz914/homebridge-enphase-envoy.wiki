@@ -16,15 +16,6 @@ Welcome to the homebridge-enphase-envoy wiki!
    * Next remove `IdentifierCashe.xxx` file with same name as `AccessoryInfo.xxx`.
    * Restart Homebridge and try add it to the Home app again.
 
-### About the plugin
-* All devices are detected automatically (Envoy, Q-Relays, AC Batteries, Meters, Microinverters, Ensemble, Encharges, Enpower, WirelessKit).
-* Envoy *device ID* is detected automatically, is required to control Power Production.
-* Envoy *password* is detected automatically or can be added in config if was already chenged by user.
-* Installer *password* is generated automatically, no need generate it manually in external generator anymore.
-* For best experiences please use *Controller App* or *EVE app* for iOS, Home app display it as unsupported.
-* Home automations and shortcuts can be used to check *Devices* communication level and change *Power Production Mode*.
-* MQTT publisch topic *Info*, *Home*, *Inventory*, *Meters*, *Meters Reading*, *Ensemble Inventor*, *Ensemble Status*, *Production*, *Production CT*, *Microinverter*, *Power Mode*, *PCU Comm Level* as payload JSON data.
-
 ### Important changes
 #### v5.9.0 and above!
 * added installer password generator, no need generate it manually in external generator anymore.
