@@ -55,3 +55,31 @@ Welcome to the homebridge-enphase-envoy wiki!
 * You can set task for the Envoy to Enable/Disable power production on the microinverters (required *installerPasswd*).
 * On a typical system during daylight hours, the Envoy will execute the task within 15 minutes.
 * More info about [Power Production task](https://support.enphase.com/s/article/How-do-I-disable-and-enable-power-production).
+
+### Adding to HomeKit
+* Each accessory needs to be manually paired. 
+  * Open the Home <img src='https://user-images.githubusercontent.com/3979615/78010622-4ea1d380-738e-11ea-8a17-e6a465eeec35.png' width='16.42px'> app on your device. 
+  * Tap the Home tab, then tap <img src='https://user-images.githubusercontent.com/3979615/78010869-9aed1380-738e-11ea-9644-9f46b3633026.png' width='16.42px'>. 
+  * Tap *Add Accessory*, and select *I Don't Have a Code, Cannot Scan* or *More options*. 
+  * Select Your accessory and press add anyway. 
+  * Enter the PIN or scan the QR code, this can be found in Homebridge UI or Homebridge logs.
+  * Complete the accessory setup.
+
+## Limitations
+* That maximum Services for 1 accessory is 100. If Services > 100, accessory stop responding.
+* The Services in this accessory are:
+  * Information.
+  * Envoy.
+  * Q-Relays.
+  * Meters.
+  * Microinverters.
+  * AC Batteries.
+  * Ensemble.
+  * Encharges.
+  * Production.
+  * Consumption.
+
+## [What's New](https://github.com/grzegorz914/homebridge-enphase-envoy/blob/main/CHANGELOG.md)
+
+## Development
+Please feel free to create a Pull request and help in development. It will be highly appreciated.
