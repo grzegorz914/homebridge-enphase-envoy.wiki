@@ -83,3 +83,29 @@ Welcome to the homebridge-enphase-envoy wiki!
 
 ## Development
 Please feel free to create a Pull request and help in development. It will be highly appreciated.
+
+# Bonus Top Bar on Mac!!!
+1. Download `enphase_envoy.15s.rb`.
+2. Open the Terminal app. 
+3. Install homebrew: `/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/main/install)"`.
+4. Install digest auth: `gem install net-http-digest_auth`.
+5. Install [xBar](https://github.com/matryer/xbar/releases)
+6. Edit the `enphase_envoy.15s.rb` file and change the `MICROINVERTERS_SUM_WATTS = 5400` to Your microinverters power.
+7. Edit the `enphase_envoy.15s.rb` file and change `ENVOY_IP = envoy.local` to IP Address of Your Envoy if nedded.
+8. If You already changed Your standard Envoy password, edit the `enphase_envoy.15s.rb` file and change `uri.password = envoySerial[-6,6]`.
+9. Run [xBar](https://github.com/matryer/xbar) and go to xbar>>>Open Plugin Folder and chose folder where You placed the `enphase_envoy.15s.rb`.
+10. After a few seconds You will see all data on the Top Bar:
+
+### Quick info about file name and its function:
+1. The `enphase_envoy` just the file name.
+2. The `15s` data refresh time.
+3. The `rb` file extension.
+
+Data refresh time
+* 15s - 15 seconds
+* 1m - 1 minute
+* 1h - 1 hour
+
+<p align="left">
+  <a href="https://github.com/grzegorz914/homebridge-enphase-envoy"><img src="https://raw.githubusercontent.com/grzegorz914/homebridge-enphase-envoy/main/graphics/envoy_topbar.png" width="200"></a>
+</p>
