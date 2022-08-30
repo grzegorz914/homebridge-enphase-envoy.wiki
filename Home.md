@@ -96,7 +96,7 @@ Please feel free to create a Pull request and help in development. It will be hi
 9. Run [xBar](https://github.com/matryer/xbar) and go to xbar>>>Open Plugin Folder and chose folder where You placed the `enphase_envoy.15s.rb`.
 10. After a few seconds You will see all data on the Top Bar:
 
-### Quick info about file name and its function:
+#### Quick info about file name and its function:
 1. The `enphase_envoy` just the file name.
 2. The `15s` data refresh time.
 3. The `rb` file extension.
