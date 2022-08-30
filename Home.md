@@ -51,7 +51,7 @@ Welcome to the homebridge-enphase-envoy wiki!
 * Production Current Level (Wh)/(kWh) - is the Energy production (Lifetime and 7Days in kWh, Today in Wh).
 * Consumption Current Level (Wh)/(kWh) - is the Total and Net Energy Consumption (Lifetime and 7Days in kWh, Today in Wh).
 
-## Power Production Control
+### Power Production Control
 * You can set task for the Envoy to Enable/Disable power production on the microinverters (required *installerPasswd*).
 * On a typical system during daylight hours, the Envoy will execute the task within 15 minutes.
 * More info about [Power Production task](https://support.enphase.com/s/article/How-do-I-disable-and-enable-power-production).
@@ -65,7 +65,7 @@ Welcome to the homebridge-enphase-envoy wiki!
   * Enter the PIN or scan the QR code, this can be found in Homebridge UI or Homebridge logs.
   * Complete the accessory setup.
 
-## Limitations
+### Limitations
 * That maximum Services for 1 accessory is 100. If Services > 100, accessory stop responding.
 * The Services in this accessory are:
   * Information.
@@ -79,12 +79,12 @@ Welcome to the homebridge-enphase-envoy wiki!
   * Production.
   * Consumption.
 
-## [What's New](https://github.com/grzegorz914/homebridge-enphase-envoy/blob/main/CHANGELOG.md)
+### [What's New](https://github.com/grzegorz914/homebridge-enphase-envoy/blob/main/CHANGELOG.md)
 
-## Development
+### Development
 Please feel free to create a Pull request and help in development. It will be highly appreciated.
 
-# Bonus Top Bar on Mac!!!
+### Bonus Top Bar on Mac!!!
 1. Download `enphase_envoy.15s.rb`.
 2. Open the Terminal app. 
 3. Install homebrew: `/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/main/install)"`.
