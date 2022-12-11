@@ -6,8 +6,6 @@ Welcome to the homebridge-enphase-envoy wiki!
 
 ### Know issues
 * If used with Hoobs, there is a possible configuration incompatibilty.
-* Envoy with firmware 7.x.x will not work due to new authentications method.
-* More info and discusion about authentication method changed and loss of local API connectivity [here](https://support.enphase.com/s/question/0D53m00006ySLuRCAW/unimpressed-with-loss-of-local-api-connectivity-to-envoys)
 
 ### Troubleshooting
 * If for some reason the device is not displayed in HomeKit app try this procedure:
@@ -17,6 +15,9 @@ Welcome to the homebridge-enphase-envoy wiki!
    * Restart Homebridge and try add it to the Home app again.
 
 ### Important changes
+#### v6.0.0 and above!
+* added support for firmware 7.x.x and token authorization method.
+
 #### v5.9.0 and above!
 * added installer password generator, no need generate it manually in external generator anymore.
 
