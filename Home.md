@@ -15,7 +15,7 @@ Welcome to the homebridge-enphase-envoy wiki!
    * Restart Homebridge and try add it to the Home app again.
 
 ### Important changes
-#### [7.0.0] - (14.07.2023)
+#### v7.0.0 and above!
 * After Update to this version need to make corespondent changes in plugin config!!!
  * Removed properties
    - `envoyFirmware7xxToken`
