@@ -22,7 +22,7 @@ Welcome to the homebridge-enphase-envoy wiki!
  * Added properties
    - `enlightenUser`
    - `enlightenPasswd`
-   - `envoySerialNumber
+   - `envoySerialNumber`
 
 #### v6.0.0 and above!
 * added support for firmware 7.x.x and token authorization method.
