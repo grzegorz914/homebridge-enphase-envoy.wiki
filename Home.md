@@ -14,7 +14,7 @@ Welcome to the homebridge-enphase-envoy wiki!
     * Remove the AVR child bridge and the accessory, restart homebridge and try to add it again.
   * Alternative method:
     * Go to `./homebridge/persist` macOS or `/var/lib/homebridge/persist` for RPI.
-    * Remove `AccessoryInfo.xxx` file which contain Your device data: `{"displayName":"AV Receiver"}`.
+    * Remove `AccessoryInfo.xxx` file which contain Your device data: `{"displayName":"Envoy"}`.
     * Next remove `IdentifierCashe.xxx` file with same name as `AccessoryInfo.xxx`.
     * Restart Homebridge and try add it to the HomeKit app again.
 
